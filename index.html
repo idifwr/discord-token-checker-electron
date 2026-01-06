@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discord Token Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Discord Token Checker</h1>
+      <p class="subtitle">Professional desktop tool for token generation and validation</p>
+    </header>
+
+    <div class="card">
+      <div class="input-group">
+        <label for="count">Number of tokens to generate and check</label>
+        <input type="number" id="count" min="1" max="5000" value="100">
+      </div>
+
+      <button id="startBtn">Start Generation & Checking</button>
+
+      <div class="progress-container">
+        <div class="progress-bar" id="progress"></div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-value" id="checked">0</div>
+          <div class="stat-label">Checked</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value valid" id="valid">0</div>
+          <div class="stat-label">Valid</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value invalid" id="invalid">0</div>
+          <div class="stat-label">Invalid</div>
+        </div>
+      </div>
+
+      <div class="results" id="results"></div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
